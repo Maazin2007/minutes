@@ -27,8 +27,9 @@ hs_err_pid*
 replay_pid*
 
 # Java / Maven / Spring Boot
+HELP.md
 target/
-!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 *.class
@@ -38,11 +39,11 @@ target/
 *.nar
 *.iml
 .idea/
+.apt_generated
 .classpath
+.factorypath
 .project
 .settings/
-.apt_generated
-.factorypath
 .springBeans
 .sts4-cache
 nbproject/private/
